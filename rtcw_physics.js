@@ -509,9 +509,10 @@ export class RTCWPlayerController {
     }
 
     // 6. Ground vs Air movement
+    const analogScale = Math.min(1, wishLen);
     if (this.grounded) {
       this._applyFriction(dt);
-      const wishSpeed = wishLen > 1e-4 ? maxSpeed : 0;
+      const wishSpeed = wishLen > 1e-4 ? maxSpeed * analogScale : 0;
       this._accelerate(wishX, wishY, 0, wishSpeed, RTCW_SPEC.ACCELERATE, dt);
       // Project velocity onto ground plane
       const speedBefore = Math.hypot(this.velocity[0], this.velocity[1], this.velocity[2]);
@@ -527,7 +528,7 @@ export class RTCWPlayerController {
         this._stepSlideMove(dt, false);
       }
     } else {
-      const wishSpeed = wishLen > 1e-4 ? maxSpeed : 0;
+      const wishSpeed = wishLen > 1e-4 ? maxSpeed * analogScale : 0;
       this._accelerate(wishX, wishY, 0, wishSpeed, RTCW_SPEC.AIR_ACCELERATE, dt);
       this._stepSlideMove(dt, true);
     }
