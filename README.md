@@ -92,7 +92,7 @@
 ## 🚀 快速啟動
 
 ### 方式一：GitHub Pages 線上遊覽
-直接開啟：**https://pondahai.github.io/et-honmao-taipei/**，完全不需安裝遊戲或架設後端伺服器。
+直接開啟 **[https://pondahai.github.io/et-honmao-taipei/](https://pondahai.github.io/et-honmao-taipei/)** ，完全不需安裝遊戲或架設後端伺服器。
 
 ### 方式二：本機執行
 Windows 使用者直接雙擊 `啟動檢視器.bat`，或於此資料夾執行：
