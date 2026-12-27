@@ -1148,6 +1148,12 @@
     const urlParams = new URLSearchParams(window.location.search);
     const initScene = urlParams.get('scene') === 'taipei' ? 'taipei' : 'honmao';
     const initTod = ['noon', 'sunset', 'night'].includes(urlParams.get('tod')) ? urlParams.get('tod') : 'noon';
+    const initExp = parseFloat(urlParams.get('exp'));
+    if (!Number.isNaN(initExp) && initExp > 0) {
+      renderer.toneMappingExposure = initExp;
+      document.getElementById('slider-exposure').value = initExp;
+      document.getElementById('val-exposure').textContent = initExp.toFixed(2);
+    }
     if (urlParams.get('hidehud') === '1') {
       document.body.classList.add('hud-hidden');
       document.getElementById('btn-toggle-hud').style.display = 'none';
