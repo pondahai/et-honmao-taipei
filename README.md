@@ -28,7 +28,7 @@
 
 這組場景源自 2003–2008 年間在舊硬碟中保存的 **Wolfenstein: Enemy Territory (RTCW)** 自製地圖專案：
 - **淡水紅毛城（`honmao.bsp`）**：紅毛城主堡、砲台坡道、英國領事官邸紅磚拱廊與綠釉花瓶欄杆、室內藏品「蟠龍花瓶」與「紅毛城鑰匙」。
-- **台北城（`taipei.bsp`）**：保安宮傳統飛簷廟宇與龍柱、台北城門、復古台北車站與鐵道街景，保留原始 q3map2 烘焙光照貼圖。
+- **台北城（`taipei.bsp`）**：保安宮傳統飛簷廟宇與龍柱、復古台北車站與冒煙蒸汽火車頭、地圖中央的**台灣鐵道飯店**、鐵道末端的**台灣電力株式會社**、以及**兩座台北城門（含北門承恩門）**，完整保留原始 q3map2 烘焙光照貼圖。
 
 透過自製 Python 解析管線，將原始 **IBSP v47** 幾何、**貝茲曲面（Bezier Patch）**、**4,409 條 `.shader` 定義**、**BSP 碰撞樹** 與 **`.md3` / `.ms3d` 3D 物件** 轉換為輕量二進位格式，無需安裝任何老遊戲即可在瀏覽器以 60 FPS 即時探索！
 
@@ -46,15 +46,23 @@
 | :---: | :---: |
 | ![英國領事官邸花瓶欄杆](screenshots/honmao_consulate_vases.png) | ![蟠龍花瓶](screenshots/honmao_panlong_vase.png) |
 
-### 2. 台北城與保安宮（Taipei）
+### 2. 台北城歷史建築群（Taipei）
 
-| 保安宮廟宇飛簷與龍柱（黃昏光影） | 台北城鳥瞰全景（廟宇・城門・街區） |
+| 保安宮廟宇飛簷與龍柱（黃昏光影） | 台北城鳥瞰全景（廟宇・鐵道飯店・城門・街區） |
 | :---: | :---: |
 | ![保安宮廟宇](screenshots/taipei_temple_roof.png) | ![台北城全景](screenshots/taipei_overview.png) |
 
-| 復古台北車站（含雙開感應自動門 `stationdoor1`） |
-| :---: |
-| ![台北車站](screenshots/taipei_station.png) |
+| 蒸汽火車頭與鐵道月台（含動態冒煙煙囪） | 復古台北車站（含雙開感應自動門 `stationdoor1`） |
+| :---: | :---: |
+| ![蒸汽火車頭](screenshots/taipei_locomotive.png) | ![台北車站](screenshots/taipei_station.png) |
+
+| 台灣鐵道飯店（地圖中央巴洛克建築） | 台灣電力株式會社（鐵道末端・黃昏） |
+| :---: | :---: |
+| ![台灣鐵道飯店](screenshots/taipei_railway_hotel.png) | ![台灣電力株式會社](screenshots/taipei_electric_power.png) |
+
+| 台北城門（一）石砌拱門與紅柱城樓 | 台北城門（二）北門承恩門風格紅磚城樓 |
+| :---: | :---: |
+| ![台北城門一](screenshots/taipei_city_gate.png) | ![台北城門二](screenshots/taipei_city_gate2.png) |
 
 ---
 
